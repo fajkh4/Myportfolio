@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrapper">
+        <a href="#" class="logo">
+          <img src="../lego.png" alt="My Portfolio 로고" />
+          <span>My Portflio</span>
+        </a>
+        <button class="menu-toggle" aria-label="메뉴 열기" aria-expanded="false">☰</button>
+        <nav class="nav" id="main-nav">
+          <a href="#home">Home</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="container hero-grid">
+          <div class="hero-text reveal">
+            <p class="eyebrow">MODERN PORTFOLIO</p>
+            <h1>깔끔하고 감각적인 웹 경험을 만듭니다.</h1>
+            <p>
+              프론트엔드 중심으로 사용자에게 직관적이고 매끄러운 인터랙션을 제공하는
+              포트폴리오입니다.
+            </p>
+            <a href="#projects" class="btn">프로젝트 보기</a>
+          </div>
+          <div class="hero-image reveal">
+            <img
+              src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=1800&q=80"
+              alt="모던한 건축물과 푸른 하늘"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="projects section" id="projects">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">PROJECTS</p>
+            <h2>주요 작업물</h2>
+          </div>
+          <div class="project-grid">
+            <article class="project-card reveal">
+              <img
+                src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=800&q=80"
+                alt="코드가 보이는 모니터"
+              />
+              <div class="card-body">
+                <h3>TaskFlow Web App</h3>
+                <p>생산성 향상을 위한 할 일 관리 대시보드 UI/UX 설계 및 구현.</p>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <img
+                src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80"
+                alt="디자인 시안과 노트북"
+              />
+              <div class="card-body">
+                <h3>Brand Landing Page</h3>
+                <p>브랜드 아이덴티티를 반영한 반응형 랜딩 페이지 제작 프로젝트.</p>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <img
+                src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80"
+                alt="협업 중인 팀원들"
+              />
+              <div class="card-body">
+                <h3>Team Collaboration Tool</h3>
+                <p>실시간 협업 기능 중심의 내부 도구 프론트엔드 개발 및 개선.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact section" id="contact">
+        <div class="container contact-wrap reveal">
+          <div class="section-head">
+            <p class="eyebrow">CONTACT</p>
+            <h2>함께 일할 기회를 기다립니다.</h2>
+          </div>
+          <form class="contact-form" id="contact-form">
+            <label>
+              이름
+              <input type="text" name="name" placeholder="홍길동" required />
+            </label>
+            <label>
+              이메일
+              <input type="email" name="email" placeholder="you@email.com" required />
+            </label>
+            <label>
+              메시지
+              <textarea name="message" rows="5" placeholder="내용을 입력해 주세요." required></textarea>
+            </label>
+            <button type="submit" class="btn">메시지 보내기</button>
+            <p class="form-result" id="form-result" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© 2026 MINPORT. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
